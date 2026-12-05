@@ -1,0 +1,9 @@
+{
+  "schema": "synth.project/v2",
+  "name": "cotter-bend-river",
+  "title": "Cotter River Surface",
+  "manifest": "manifest.q42.yaml",
+  "main_source": "source/cotter-river.vibe",
+  "ontology": "ontology/artefact.n3",
+  "quality_profile": "production16"
+}

@@ -1,0 +1,30 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix envo: <http://purl.obolibrary.org/obo/ENVO_> .
+@prefix rcc8: <https://qualiadb.org/ontology/rcc8#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/hydrology/cotter-bend-river>
+    a ecopunk:LandscapeBoundaryTwin ;
+    ecopunk:hasSubterraneanHorizon <https://ecopunk.org/entity/hydrology/cotter-bend-river#horizon_topsoil_A> , <https://ecopunk.org/entity/hydrology/cotter-bend-river#horizon_subsoil_B> , <https://ecopunk.org/entity/hydrology/cotter-bend-river#horizon_bedrock_R> ;
+    ecopunk:hasEcologicalZone <https://ecopunk.org/entity/hydrology/cotter-bend-river#zone_in_channel_macrophyte> , <https://ecopunk.org/entity/hydrology/cotter-bend-river#zone_riparian_gallery> , <https://ecopunk.org/entity/hydrology/cotter-bend-river#zone_box_gum_woodland_slope> ;
+    ecopunk:hasInChannelGeomorphology <https://ecopunk.org/entity/hydrology/cotter-bend-river#granite_boulder_outcrops> , <https://ecopunk.org/entity/hydrology/cotter-bend-river#alluvial_cobble_point_bars> , <https://ecopunk.org/entity/hydrology/cotter-bend-river#aerated_whitewater_riffles> ;
+    ecopunk:boulderCount "32"^^xsd:integer ;
+    ecopunk:cobblePointBarCount "6"^^xsd:integer ;
+    ecopunk:riffleCrestCount "8"^^xsd:integer ;
+    rcc8:externallyConnected <https://ecopunk.org/entity/landscape/cotter-bend-terrain> .
+
+{
+    ?flora ecopunk:plantedOnTerrain <https://ecopunk.org/entity/hydrology/cotter-bend-river> ;
+           ecopunk:rootCollarElevationM ?ySurface .
+} => {
+    ?flora ecopunk:maxRootVertexYM ?ySurface ;
+           ecopunk:enforcesSlopedSubterraneanRootSkeleton true .
+} .
+
+{
+    ?craft ecopunk:traversesReach <https://ecopunk.org/entity/hydrology/cotter-bend-river> ;
+           ecopunk:encountersFeature <https://ecopunk.org/entity/hydrology/cotter-bend-river#granite_boulder_outcrops> .
+} => {
+    ?craft ecopunk:appliesRigidObstacleDeflection true ;
+           ecopunk:riparianTurbulenceCoupling "riffle_wake" .
+} .
