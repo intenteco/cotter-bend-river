@@ -1,9 +1,9 @@
-@prefix qualia: <https://qualiadb.org/ontology/> .
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix ecopunk: <https://ns.civics.au/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/hydrology/cotter-bend-river>
+<https://ns.civics.au/eco-intent/entity/hydrology/cotter-bend-river>
     a ecopunk:LandscapeBoundaryTwin ;
     dct:title "Cotter River Reach Channel & Flood-Stage Surface" ;
     dct:creator "Timothy Charles Holborn" ;

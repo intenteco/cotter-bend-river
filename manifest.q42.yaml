@@ -1,47 +1,73 @@
----
-"@context":
-  "@vocab": "https://qualiadb.org/schema/q42#"
-  ecopunk: "https://ecopunk.org/ontology/biosphere#"
-  envo: "http://purl.obolibrary.org/obo/ENVO_"
-  dct: "http://purl.org/dc/terms/"
-"@id": "https://ecopunk.org/entity/hydrology/cotter-bend-river"
-"@type":
-  - "HypermediaAssetManifest"
-  - "ecopunk:LandscapeBoundaryTwin"
-schema_version: "yaml-ld-q42/v2"
-name: "cotter-bend-river"
-slug: "cotter-bend-river"
-title: "Cotter River Reach Channel & Flood-Stage Surface"
-domain: "hydrology"
-epistemic_zone: "empirical"
-embodiment_mode: "holographic_10d_v2"
+# Copyright (c) 2026 Timothy Charles Holborn. Licensed under CC BY-NC-ND 4.0
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/schema/q42#
+  biosphere: https://ns.civics.au/biosphere#
+  cosmos: https://ns.civics.au/cosmos#
+  dct: http://purl.org/dc/terms/
+'@id': https://ns.civics.au/eco-intent/entity/hydrology/cotter-bend-river
+'@type':
+- HypermediaAssetManifest
+- biosphere:LandscapeBoundaryTwin
+schema: yaml-ld-q42/v2
+name: cotter-bend-river
+slug: cotter-bend-river
+title: Cotter Bend River Channel
+domain: hydrology
+epistemic_class: empirical
+embodiment_mode: holographic_10d_v2
 fiction: false
-quality_profile: "production16"
+quality_profile: production16
 export_ai_tools: true
-dct:creator: "Timothy Charles Holborn"
-dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-spatial_boundaries:
-  crs: "EPSG:7855 (GDA2020 / MGA Zone 55)"
-  origin_lat_lon_elev: [-35.324, 148.948, 532.0]
-  riparian_buffer_width_m: 35.0
-  soil_a_horizon_depth_m: 0.35
-  soil_b_horizon_depth_m: 1.85
-  weathered_saprolite_bedrock_depth_m: 4.80
-multiscale_strata:
-  L0_Continuum: "copernicus_dem_slga_regolith_bedrock_and_thalweg_m64"
-  L1_RigidArticulated: "gtop_spatial_boundary_zones_and_subterranean_root_clamp"
-  L2_SoftBodyFluid: "shallow_water_discharge_and_bank_erosion_morph"
-  L3_MolecularChemical: "alluvial_clay_cation_exchange_and_dissolved_oxygen"
-  L4_CellularBiological: "hyporheic_biofilm_and_rhizosphere_microbiome"
-  L5_EcologicalGeomorphic: "murrumbidgee_cotter_riparian_ecotone_zonation"
-  L6_QuantumPhysics: "telluric_streaming_potential_and_water_vibrational_absorption"
+dct:creator: Timothy Charles Holborn
+dct:license: CC-BY-NC-ND-4.0
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
+computational_strata:
+  L0_Continuum: bathymetric_dem_thalweg_and_hydrostatic_datum_m64
+  L1_RigidArticulated: static_rigid_channel_bed_and_bank_boundaries
+  L2_SoftBodyFluid: eulerian_shallow_water_discharge_and_wave_spectrum
+  L3_MolecularChemical: dissolved_oxygen_salinity_and_turbidity_optics
+  L4_CellularBiological: periphyton_hyporheic_biofilm_and_reef_ecology
+  L5_EcologicalGeomorphic: riparian_and_coastal_ecotone_morphology
+  L6_QuantumPhysics: fresnel_water_absorption_refraction_and_caustics
+human_rights_governance:
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
+  moral_rights_protected: true
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+artifacts:
+  hmc: dist/cotter-bend-river.hmc
+  primary_10d: dist/cotter-bend-river-pbr.10d
+  film_10d: dist/derivatives/cotter-bend-river-film-h5.10d
+  game_10d: dist/derivatives/cotter-bend-river-game-h4-slim.10d
+  cartoon_10d: dist/derivatives/cotter-bend-river-cartoon.10d
+  custodianship_n3: source/custodianship.n3
+  actuation_vibe: source/actuation.vibe
+spatial_boundaries:
+  aabb_min_m:
+  - -579.0
+  - 22.7788
+  - -534.0
+  aabb_max_m:
+  - 579.0
+  - 44.6169
+  - 534.0
+  coordinate_frame: right_handed_y_up_meters
 provenance:
-  was_derived_from: "urn:sha256:4cbc5c39a5831a6f0c2495da219659f968e846684f87ae2a51f6a518ca14694b"
-  pre_upgrade_sha256: "4cbc5c39a5831a6f0c2495da219659f968e846684f87ae2a51f6a518ca14694b"
+  was_derived_from: 4cbc5c39a5831a6f0c2495da219659f968e846684f87ae2a51f6a518ca14694b
+  w5_eco1_hmc_sha256: b2394b662ffba432b8d71d6d54f1017135f592978b0601f8bb905747761ae17c
+  earth_landmask_source: procedural_dem_or_existing_gis
+  watermarked_textures_removed: false
+maturity_tier: M1
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW

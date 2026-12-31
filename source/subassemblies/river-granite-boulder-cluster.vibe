@@ -13,7 +13,7 @@ let assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {
 });
 let pbr = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
     mesh: assembly.mesh,
-    entity_iri: "https://ecopunk.org/entity/hydrology/cotter-river-granite-boulder-cluster",
+    entity_iri: "https://ns.civics.au/eco-intent/entity/hydrology/cotter-river-granite-boulder-cluster",
     topology: true,
     spatial_index: true
 });

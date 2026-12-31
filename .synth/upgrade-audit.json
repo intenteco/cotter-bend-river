@@ -1,7 +1,7 @@
 {
   "slug": "cotter-bend-river",
   "root_kind": "eco-intent",
-  "local_path": "C:\\github\\eco-intent\\cotter-bend-river",
+  "local_path": "<workspace>\eco-intent\\cotter-bend-river",
   "target_github_repo": "https://github.com/intenteco/cotter-bend-river",
   "family_id": "corridor_geomorphic",
   "batch_wave": "Wave 6 — Regional Corridor & Catchment Geomorphology",

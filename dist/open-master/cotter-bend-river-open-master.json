@@ -1,0 +1,21 @@
+{
+  "schema": "qualia.open-master-archive/v1",
+  "slug": "cotter-bend-river",
+  "org": "eco-intent",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "master_10d": "dist/derivatives/cotter-bend-river-film-h5.10d",
+  "game_slim_10d": "dist/derivatives/cotter-bend-river-game-h4-slim.10d",
+  "cartoon_10d": "dist/derivatives/cotter-bend-river-cartoon.10d",
+  "resolution": 1024,
+  "ktx2_keys": [
+    "textures/ktx2/c3860b230fbd0d9d4d3ec3b3b1086bf21b99458eb293015597e83ff402e788c8/rgba8.ktx2",
+    "textures/ktx2/7602b6285331b2344c0955f3cfff789cc95b3cdd26defd1f235544697a5adf76/rgba8.ktx2",
+    "textures/ktx2/e554ded6c9a6348195c175aadb1d2c809d907ceceee9a994fbc82b5341043a4b/rgba8.ktx2"
+  ],
+  "qar_backup_dir": "urn:qar-backup:sota11/cotter-bend-river",
+  "png_textures": [
+    "dist/textures/c3860b230fbd0d9d4d3ec3b3b1086bf21b99458eb293015597e83ff402e788c8.png",
+    "dist/textures/7602b6285331b2344c0955f3cfff789cc95b3cdd26defd1f235544697a5adf76.png",
+    "dist/textures/e554ded6c9a6348195c175aadb1d2c809d907ceceee9a994fbc82b5341043a4b.png"
+  ]
+}
