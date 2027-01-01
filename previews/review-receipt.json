@@ -19,7 +19,7 @@
       47.564998626708984,
       -131.01499938964844
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 7,
     "lighting": {
@@ -52,24 +52,27 @@
     "shadows_available": true,
     "tangents": "authored",
     "texture_coordinates": "authored-UV01",
-    "triangle_count": 5520,
-    "vertex_count": 2854,
+    "triangle_count": 9032,
+    "vertex_count": 4610,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 849920,
-    "path": "\\/?/<workspace>/eco-intent/cotter-bend-river/dist/cotter-bend-river.10d",
-    "sha256": "f81717a0be2c4d313579d16de62d85aa4d3d5f6c38914b52da1409d567af920d"
+    "bytes": 1352256,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\cotter-bend-river\\subd\\export\\cotter-bend-river-pbr.10d",
+    "sha256": "d22c686d8b41acfae38d10e9a3b9372049535e2b1d6c111683a12ae20ca3b515"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 96696,
+      "bytes": 4699146,
       "camera_distance_applied": 2224.770263671875,
       "camera_distance_requested": 2224.770263671875,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "73b99b9af2f128747364df99765fd0ae5bdd0144526418ffe0b760eeb77f792f",
+      "sha256": "d4c01c3c94306c6340a2983db1cf23f2f334e0c41731238a2144b3a89d8317bf",
       "width": 2048
     },
     {
-      "bytes": 93889,
+      "bytes": 4696724,
       "camera_distance_applied": 2224.770263671875,
       "camera_distance_requested": 2224.770263671875,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "9a47eeee956abbf56fd525e1ebb9b24dc6c007f5c95c2b4071c83344e0017b7e",
+      "sha256": "c3a09856efdd71ecdb904691b9073fb01976b89becdb5f420360666c0b56a538",
       "width": 2048
     },
     {
-      "bytes": 94866,
+      "bytes": 4697807,
       "camera_distance_applied": 2224.770263671875,
       "camera_distance_requested": 2224.770263671875,
       "camera_pitch": 0.11999999731779099,
@@ -113,7 +116,7 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "c47c8bcf36056dd5ffe366ac0718a6fe112e6eeae5930cc3c3d564b811b73edd",
+      "sha256": "d89510866ed64a5b4d75c0bfcc5a091a5f89cf21010000c3b2aab8a28a7ffeb4",
       "width": 2048
     }
   ]
