@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Synth .10d Preview · \\?\C:\github\eco-intent\cotter-bend-river\dist\cotter-bend-river-pbr.10d</title><style>
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Synth .10d Preview · cotter-bend-river/dist/cotter-bend-river-pbr.10d</title><style>
 :root {
   --background: #0a1014;
   --surface: #0f171d;
@@ -370,7 +370,7 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
   <main class="max-w-5xl mx-auto space-y-4">
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 shadow-sm space-y-3">
       <div class="text-xs font-mono uppercase tracking-wider text-[var(--muted-foreground)]">synth.native-10d-preview/v1 · Volumetric Turntable</div>
-      <h1 class="text-lg font-semibold font-mono truncate">\\?\C:\github\eco-intent\cotter-bend-river\dist\cotter-bend-river-pbr.10d</h1>
+      <h1 class="text-lg font-semibold font-mono truncate">cotter-bend-river/dist/cotter-bend-river-pbr.10d</h1>
       <div class="text-xs font-mono text-[var(--muted-foreground)]">SHA-256: c7d7135c662c6ab0cfc71d973bd6c53231128360fadbd0a6a4c9ef758bd54bb2 (1357184 B)</div>
       <div class="flex flex-wrap items-center gap-3 pt-2 border-t border-[var(--border)]">
         <button id="motion-play-btn" onclick="toggleMotionPlay()" class="px-3 py-1 rounded-md text-xs font-mono font-semibold border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)]">Play Motion</button>
@@ -459,7 +459,7 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
   &quot;scope&quot;: &quot;native readback PNG projection; not model acceptance or an adapter capability receipt&quot;,
   &quot;source&quot;: {
     &quot;bytes&quot;: 1357184,
-    &quot;path&quot;: &quot;\\\\?\\C:\\github\\eco-intent\\cotter-bend-river\\dist\\cotter-bend-river-pbr.10d&quot;,
+    &quot;path&quot;: &quot;cotter-bend-river/dist/cotter-bend-river-pbr.10d&quot;,
     &quot;sha256&quot;: &quot;c7d7135c662c6ab0cfc71d973bd6c53231128360fadbd0a6a4c9ef758bd54bb2&quot;
   },
   &quot;textures&quot;: {
@@ -551,7 +551,7 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
     function submitViewportAnnotation() {
       var comment = (document.getElementById('ann-comment') || {}).value || '';
       var status = document.getElementById('ann-status');
-      var payload = { file: '\\?\C:\github\eco-intent\cotter-bend-river\dist\cotter-bend-river-pbr.10d', lane: 'working', frame_index: currentViewIndex, comment: comment, rating: 3 };
+      var payload = { file: 'cotter-bend-river/dist/cotter-bend-river-pbr.10d', lane: 'working', frame_index: currentViewIndex, comment: comment, rating: 3 };
       fetch('http://127.0.0.1:8787/api/project/annotations', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1357184,
-    "path": "\\\\?\\C:\\github\\eco-intent\\cotter-bend-river\\dist\\cotter-bend-river-pbr.10d",
+    "path": "cotter-bend-river/dist/cotter-bend-river-pbr.10d",
     "sha256": "c7d7135c662c6ab0cfc71d973bd6c53231128360fadbd0a6a4c9ef758bd54bb2"
   },
   "textures": {
